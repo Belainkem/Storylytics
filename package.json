@@ -1,0 +1,53 @@
+{
+  "name": "storylytics",
+  "version": "1.0.0",
+  "description": "Narrative Generator for Data Insights - The ChatGPT of business reports",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "lucide-react": "^0.292.0",
+    "recharts": "^2.8.0",
+    "axios": "^1.6.0",
+    "openai": "^4.20.0",
+    "langchain": "^0.0.200",
+    "csv-parser": "^3.0.0",
+    "xlsx": "^0.18.5",
+    "date-fns": "^2.30.0",
+    "react-hook-form": "^7.47.0",
+    "react-hot-toast": "^2.4.1",
+    "framer-motion": "^10.16.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  },
+  "keywords": [
+    "analytics",
+    "storytelling",
+    "business-intelligence",
+    "data-visualization",
+    "narrative-generation"
+  ],
+  "author": "Storylytics Team",
+  "license": "MIT"
+} 
